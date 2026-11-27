@@ -22,7 +22,7 @@ export function Footer() {
     {
       label: "LinkedIn",
       icon: RiLinkedinBoxLine,
-      href: "https://www.linkedin.com/company/115842913/admin/notifications/all/",
+      href: "https://www.linkedin.com/company/techline-venture",
     },
   ];
 
