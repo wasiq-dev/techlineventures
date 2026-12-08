@@ -5,7 +5,7 @@ import { RiMapPin2Line, RiPhoneLine, RiMailLine, RiTimeLine } from "react-icons/
 export function ContactInfo({
   company,
 }: {
-  company: { address: string; email: string };
+  company: { addresses: readonly string[]; email: string };
 }) {
   return (
     <div className="card p-8 sm:p-10 bg-gradient-to-br from-cyan/[0.02] to-blue-50/[0.02] backdrop-blur-md border border-cyan/10 shadow-[0_24px_60px_rgba(0,229,255,0.05)]">
