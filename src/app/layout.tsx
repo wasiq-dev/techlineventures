@@ -88,14 +88,24 @@ const organizationJsonLd = {
   logo: `${siteUrl}${defaultOgImage}`,
   description: siteDescription,
   email: company.email,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "30 N Gould St Ste R",
-    addressLocality: "Sheridan",
-    addressRegion: "WY",
-    postalCode: "82801",
-    addressCountry: "US",
-  },
+  address: [
+    {
+      "@type": "PostalAddress",
+      streetAddress: "30 N Gould St Ste R",
+      addressLocality: "Sheridan",
+      addressRegion: "WY",
+      postalCode: "82801",
+      addressCountry: "US",
+    },
+    {
+      "@type": "PostalAddress",
+      streetAddress: "11116 Jim Thorpe Ln",
+      addressLocality: "Austin",
+      addressRegion: "TX",
+      postalCode: "78748",
+      addressCountry: "US",
+    },
+  ],
   contactPoint: [
     {
       "@type": "ContactPoint",

@@ -111,7 +111,9 @@ export function Footer() {
               </div>
               <div>
                 <div className="text-gray2">Address</div>
-                <div className="leading-relaxed">{company.address}</div>
+                {company.addresses.map((address) => (
+                  <div key={address} className="leading-relaxed">{address}</div>
+                ))}
               </div>
             </div>
           </div>

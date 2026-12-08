@@ -29,7 +29,9 @@ export function ContactInfo({
           </span>
           <div>
             <div className="text-gray2/50 font-bold uppercase tracking-widest text-[10px]">Address</div>
-            <div className="mt-1 leading-relaxed font-medium text-white">{company.address}</div>
+            {company.addresses.map((address) => (
+              <div key={address} className="mt-1 leading-relaxed font-medium text-white">{address}</div>
+            ))}
           </div>
         </div>
 

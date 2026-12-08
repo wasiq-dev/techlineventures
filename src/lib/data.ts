@@ -2,7 +2,10 @@ export const company = {
   name: "Techline Venture",
   tagline: "Building Smart Tech for Modern Businesses",
   email: "info@techlineventure.com",
-  address: "30 N Gould St Ste R, Sheridan, Wyoming 82801, USA",
+  addresses: [
+    "30 N Gould St Ste R, Sheridan, Wyoming 82801, USA",
+    "11116 Jim Thorpe Ln, Austin, TX 78748, USA",
+  ],
   cityBadge: "🇺🇸 Sheridan, Wyoming, USA",
 } as const;
 
